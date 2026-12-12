@@ -66,6 +66,6 @@ Add reCAPTCHA for bot protection
 Dark mode toggle for better accessibility
 
 🏆 Author
-
+GitHub: @AryanDoke13
 Developed by Aryan Doke ✨
 Feel free to modify and use it in your own projects.
